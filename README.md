@@ -1,4 +1,4 @@
-# UD Chat App
+# Shan Chat App
 
 A real-time chat application developed using Node.js, Express and Socket.IO.
 
