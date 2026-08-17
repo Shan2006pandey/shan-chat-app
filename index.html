@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-app">
+        <h1>UD Chat App</h1>
+
+        <div class="join-box">
+            <input type="text" id="name" placeholder="Enter  Your Name">
+            <button id="joinBtn">Join</button>
+        </div>
+
+        <div class="chat-box" id="chatBox"></div>
+
+        <div class="input-box">
+            <input type="text" id="message" placeholder="Type Your message">
+            <button id="sendBtn">Send</button>
+        </div>
+    </div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
